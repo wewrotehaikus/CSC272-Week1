@@ -1,4 +1,4 @@
-# Week 1 - Discussion 1
+# Week 1 - Discussion 1: Analyze the Difference Between Objects and Classes with Examples
 
 In object oriented programming, a class can be thought of as a blueprint that defines the characteristics and behaviors of something. It describes what data an object can store and what actions it can perform. A class provides the overall structure that programmers use when creating objects. For example, a Dog class might contain attributes such as name, age, and breed, along with behaviors like bark or run. The class itself does not represent a specific dog. Instead, it acts as a template that outlines what every dog object should have and what it should be able to do. This makes it easier to create multiple objects that share the same structure while still having their own unique information.
 
